@@ -35,3 +35,11 @@ export interface User {
 }
 
 export type BreadcrumbItemType = BreadcrumbItem;
+
+export interface Product {
+    id: number;
+    name: string;
+    price: number;
+    description: string;f
+    vat_price: number;
+};
